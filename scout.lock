@@ -1,4 +1,4 @@
 # bin/scout from TechLuddite/Luddite-Scout, packaged into the skill.
 # build.sh downloads it at this commit and refuses any other bytes.
-commit=e1bc8e8a80a58f7cbb03065928b99b5690489719
-sha256=1e0912153f8bf4ee2095a5e0549da635ecbf7ffad9b32444be6ba6dee8d9915f
+commit=ffcd0a1356ff5220c6437687cce477be167c813f
+sha256=fa5e776e998654d8ab0e7ff0f90574b5a2153f72f7d03665f97d5e8062c0bbfa
