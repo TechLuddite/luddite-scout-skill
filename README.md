@@ -1,6 +1,6 @@
 # Luddite Scout skill
 
-An agent skill for Claude Code and the Claude apps that runs [Luddite Scout](https://github.com/TechLuddite/Luddite-Scout) on a public GitHub repository and gives the agent a summary with no text from that repository.
+An agent skill for Claude Code, the Claude apps, and other `SKILL.md` harnesses (such as Antigravity and Codex) that runs [Luddite Scout](https://github.com/TechLuddite/Luddite-Scout) on a public GitHub repository and gives the agent a summary with no text from that repository.
 
 **Status:** experimental, under active development.
 
@@ -18,6 +18,13 @@ Claude Code:
 
 ```sh
 unzip luddite-scout.skill -d ~/.claude/skills/
+```
+
+Antigravity or Codex:
+
+```sh
+unzip luddite-scout.skill -d ~/.gemini/config/skills/
+unzip luddite-scout.skill -d ~/.codex/skills/
 ```
 
 Claude apps: upload the file under Customize, Skills. This has not been tested yet. The script needs HTTPS access to `api.github.com`, `raw.githubusercontent.com`, `api.osv.dev` and `api.securityscorecards.dev`, and code execution in the Claude apps may not allow them.
